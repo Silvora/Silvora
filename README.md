@@ -41,5 +41,5 @@ Here are some ideas to get you started:
 <br />
 
 <a href="#">
-  <img src="https://streak-stats.demolab.com?user=Silvora&amp;theme=github-dark-blue" width="100%" alt="Silvora’s current and longest contribution streaks">
+  <img src="https://streak-stats.demolab.com?user=Silvora&amp;theme=github-dark-blue&amp;card_width=700" width="100%" alt="Silvora’s current and longest contribution streaks">
 </a>
