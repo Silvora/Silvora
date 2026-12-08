@@ -34,12 +34,15 @@ Here are some ideas to get you started:
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Silvora&layout=compact)-->
 
 
-<a href="#">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Silvora&amp;theme=github_dark" width="100%" alt="Silvora’s contribution history">
-</a>
-<br />
-<br />
 
 <a href="#">
   <img src="https://streak-stats.demolab.com?user=Silvora&amp;theme=github-dark-blue&amp;card_width=800" width="100%" alt="Silvora’s current and longest contribution streaks">
 </a>
+<br />
+<br />
+
+
+<a href="#">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Silvora&amp;theme=github_dark&amp;card_width=800" width="100%" alt="Silvora’s contribution history">
+</a>
+
