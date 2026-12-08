@@ -27,7 +27,6 @@ Here are some ideas to get you started:
 <br />
 <br />
 <br />
-<br />
 
 <!-- ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Silvora&show_icons=true&theme=one_dark_pro)
 
@@ -39,7 +38,6 @@ Here are some ideas to get you started:
 <a href="#">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Silvora&amp;theme=github_dark" width="100%" alt="Silvora’s contribution history">
 </a>
-<br />
 <br />
 <br />
 <br />
