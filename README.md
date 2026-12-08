@@ -28,19 +28,6 @@ Here are some ideas to get you started:
 <br />
 
 
-## 🛠 Languages and Tools
-
-<code>![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)</code>
-<code>![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)</code>
-<code>![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)</code>
-<code>![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)</code>
-<code>![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)</code>
-<code>![GoLand](https://img.shields.io/badge/GoLand-0f0f0f?&style=for-the-badge&logo=goland&logoColor=white)</code>
-<code>![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)</code>
-<br />
-<br />
-
-
 ## ⚡  Github Streaks
 
 <!-- ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Silvora&show_icons=true&theme=one_dark_pro)
@@ -51,5 +38,9 @@ Here are some ideas to get you started:
 
 
 <a href="#">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Silvora&amp;theme=github_dark" width="100%" alt="Silvora’s contribution history"></a>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Silvora&amp;theme=github_dark" width="100%" alt="Silvora’s contribution history">
+</a>
+
+<a href="#">
+  <img src="https://streak-stats.demolab.com?user=Silvora&amp;theme=github-dark-blue" width="100%" alt="Silvora’s current and longest contribution streaks">
 </a>
